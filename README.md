@@ -1,6 +1,6 @@
-## Interactive Blinking Face
+# Interactive Blinking Face
 
-# Overview
+## Overview
 
 So this Interactive Blinking Face thing is just a fun little p5.js sketch. It draws a basic cartoon face that moves around a bit. You know, the eyes blink, and the mouth shifts its look when you click the mouse. Makes it seem like the face is really there, alive and stuff.
 
