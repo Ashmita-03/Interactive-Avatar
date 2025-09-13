@@ -1,51 +1,40 @@
-# Interactive Avatar Starter Code
-This is a place for you to start building your Interactive Avatar Project!
+## Interactive Blinking Face
 
-### Project Requirements
-Your project should:
-- Include at least six shapes. 
-- Include at least three colors.
-- Include at least one clearly named variable that stores a feature of your avatar. 
-- Include at least one conditional statement.
-- Include mouse interaction.
-- Optional:
-  - Include 2-3 features that personalize your avatar.
-  - Include text that reflects your personalized avatar.
-  
-### Optional Spice Level + Extensions
-You can extend your project further by:
-- Trying a Spice Level Challenge (See Part 5)
-- Adding more features (See HQ for details)
-- Adding another conditional (See HQ for details)
-- Adding random colors (See HQ for details)
+# Overview
 
-###  Attributions
-*If you used any code, ideas, images, or resources from another person or group of people, tell us about it here. Make sure it is in the public domain, has a license that allows you to use it, or is one of your own.
-- Add here if applicable
+So this Interactive Blinking Face thing is just a fun little p5.js sketch. It draws a basic cartoon face that moves around a bit. You know, the eyes blink, and the mouth shifts its look when you click the mouse. Makes it seem like the face is really there, alive and stuff.
 
+There's also this motivational quote popping up next to it. Kind of uplifting, you know. Helps cheer you up or whatever.
 
----
+## How to Use
 
-## File Overview
+You run it in your browser, make sure p5.js is loaded up.
 
-### ← script.js
+The face shows up animated on the screen.
 
-This is where we will add the JavaScript code for our game.
+Click anywhere on the canvas to get it blinking. Eyes shut, mouth closes right when you click down. Then when you let go, eyes open back up, mouth turns into a smile.
 
-### ← assets
+Oh and read that quote for some inspiration, basically.
 
-Drag in assets, like images, to add them to your project. If you are adding an image, it is best to save it to your computer, then upload the file to the `assets` folder. The url of the image will be `assets/example.jpg` or `assets/example.png`.
+## Features
 
-### ← index.html
+Eyes that blink interactively, mouth that smiles.
 
-The HTML file contains HTML code that sets up a webpage for our game. We also add libraries in this file using HTML tags.
+The quote sits there on the canvas, motivating you.
 
-### ← README.md
+Hair looks cute in cartoon style, plus some blush on the cheeks.
 
-That's this file. This is the place to tell people more about what your game does and how you built it. 
+Code is simple, not heavy at all, perfect for beginners with p5.js.
 
-### ← style.css
+## Future Improvements
 
-The CSS file adds styling rules to your content like changing colors and fonts. We will not use this file for our game and instead update the style of our game in the script.js file.
+Maybe throw in keyboard stuff, like press a key to switch expressions.
 
+Change the background based on the mood or something.
 
+Get the hair moving, or tweak how fast it blinks.
+
+Add sounds that play when you click, you know, make it more lively.
+
+## Preview
+<img width="499" height="496" alt="image" src="https://github.com/user-attachments/assets/18590d62-363b-44ac-bf82-a2aff54d3008" />
